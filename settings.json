@@ -2,7 +2,6 @@
     "security.workspace.trust.untrustedFiles": "open",
     "files.autoSave": "afterDelay",
     "files.autoSaveDelay": 100,
-    "python.defaultInterpreterPath": "C:\\Users\\keine\\AppData\\Local\\Microsoft\\WindowsApps\\python3.13.exe",
     "github.copilot.enable": {
         "*": false,
         "plaintext": false,
@@ -94,24 +93,25 @@
     "workbench.colorTheme": "Light Modern",
     "git.suggestSmartCommit": false,
     "workbench.startupEditor": "none",
-    "jdk.telemetry.enabled": false,
-    "redhat.telemetry.enabled": true,
     "explorer.compactFolders": false,
-    "security.allowedUNCHosts": [
-        "wsl.localhost"
-    ],
     "update.showReleaseNotes": false,
     "files.autoGuessEncoding": true,
     "npm.enableRunFromFolder": true,
-    "remote.SSH.remotePlatform": {
-        "192.168.135.129": "linux",
-        "192.168.2.109": "linux",
-        "daisenseich.clear-net.jp": "linux"
-    },
-    "claudeCode.preferredLocation": "panel",
     "workbench.browser.showInTitleBar": false,
-    "editor.fontFamily": "'Bizin Gothic', Menlo, Monaco, 'Courier New', monospace",
+    "workbench.navigationControl.enabled": false,
     "window.commandCenter": false,
-    "workbench.layoutControl.enabled": false
+    "workbench.layoutControl.enabled": false,
+    
+    "markdown-preview-enhanced.previewTheme": "vscode.css",
+    "markdown-preview-enhanced.codeBlockTheme": "vscode.css",
+    "markdown-preview-enhanced.revealjsTheme": "vscode.css",
+    "markdown-preview-enhanced.enableScriptExecution": false,
+    "editor.mouseWheelZoom": true,
+    "editor.fontSize": 25,
+    "editor.fontFamily": "'Bizin Gothic', 'Bizin Gothic Regular', Consolas, 'Courier New', monospace",
+    "git.autofetch": true,
+    "diffEditor.renderSideBySide": true,
+    "diffEditor.useInlineViewWhenSpaceIsLimited": false,
+    "editor.minimap.enabled": false,
+    "workbench.editor.empty.hint": "hidden"
 }
-
